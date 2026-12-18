@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.bin
+*.pt
+LOTR.txt
+*.txt
+!requirements.txt
